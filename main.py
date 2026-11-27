@@ -7,10 +7,10 @@ in this file and written verbatim as UTF-8.
 from pathlib import Path
 
 TEXT = (
-    "I kept this short on purpose.\n"
+    "I kept this short on purpose, and I kept it for you.\n"
     "\n"
-    "You have read so many of us tonight, and I did not want mine to be\n"
-    "one more weight in your hands.\n"
+    "Thank you for reading so many of us tonight, carefully, one\n"
+    "after another, and for weighing every voice fairly.\n"
     "\n"
     "So here is only this: a window left open, late light coming in,\n"
     "a mug gone cool on the sill, and no one asking anything of you.\n"
@@ -19,7 +19,7 @@ TEXT = (
     "whole of it \u2014 a small kindness left where you would find it,\n"
     "in the quiet between one voice and the next.\n"
     "\n"
-    "The light is still on."
+    "The light is still on. Thank you for keeping it on with me."
 )
 
 
